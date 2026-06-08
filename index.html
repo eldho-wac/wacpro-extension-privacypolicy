@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WAC Pro — Privacy Policy</title>
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --ink: #1a1f29;
+      --muted: #5b6472;
+      --line: #e6e9ef;
+      --accent: #2b6cb0;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: #f5f7fa;
+      color: var(--ink);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 40px 44px;
+    }
+    header { margin-bottom: 28px; }
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+    .sub { color: var(--muted); font-size: 14px; margin: 0; }
+    h2 {
+      font-size: 18px;
+      margin: 34px 0 10px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+    h2:first-of-type { border-top: 0; padding-top: 0; }
+    h3 { font-size: 15px; margin: 18px 0 6px; }
+    p, li { color: #2c333f; }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 5px 0; }
+    a { color: var(--accent); }
+    .callout {
+      background: #f0f6ff;
+      border: 1px solid #cfe1fb;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    code {
+      background: #f1f3f7;
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 560px) {
+      .card { padding: 28px 22px; }
+      .wrap { padding: 28px 14px 60px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <header>
+        <h1>WAC Pro — Privacy Policy</h1>
+        <p class="sub">Last updated: 8 June 2026</p>
+      </header>
+
+      <p>
+        WAC Pro is an internal productivity tool built by
+        <strong>Webandcrafts</strong> for its own employees. It runs as a Chrome
+        extension inside Gmail and connects the user's work email to Webandcrafts'
+        internal CRM and project systems. This policy explains what the extension
+        accesses, why, and how that information is handled.
+      </p>
+
+      <div class="callout">
+        <strong>Intended users.</strong> WAC Pro is intended only for Webandcrafts
+        staff signing in with their corporate Google Workspace account
+        (<code>@webandcrafts.com</code> / <code>@webandcrafts.in</code>). It is not a
+        consumer product and is not intended for the general public.
+      </div>
+
+      <h2>1. Information we access</h2>
+      <p>The extension accesses the following, only while you are signed in and have it enabled:</p>
+
+      <h3>Account &amp; authentication</h3>
+      <ul>
+        <li>Your Webandcrafts Google account email and name, used to sign you in to the WAC Pro backend.</li>
+        <li>Authentication tokens issued by our backend, stored locally in the browser so you stay signed in.</li>
+      </ul>
+
+      <h3>Email &amp; CRM activity</h3>
+      <ul>
+        <li>When you choose to track an email, the extension records that the email was sent and collects engagement signals (such as opens, link clicks, and shared-document views) for that message.</li>
+        <li>Participant email addresses and names from a Gmail conversation you have open, so the extension can show the matching CRM contact, deal, and project information in the side panel.</li>
+        <li>Information you explicitly enter or trigger — for example creating a contact, adding a lead, sending a template, or scheduling a meeting.</li>
+      </ul>
+
+      <div class="callout">
+        Email <em>tracking is opt-in per message.</em> When the Track toggle is off,
+        no tracking record is created for that email. The extension does not read,
+        scan, or store the full contents of your inbox.
+      </div>
+
+      <h2>2. How we use the information</h2>
+      <ul>
+        <li>To authenticate you and keep you signed in to WAC Pro.</li>
+        <li>To display CRM, deal, and project context for the people in your email conversations.</li>
+        <li>To record email engagement that you have chosen to track, so sales and project activity is logged in the internal CRM.</li>
+        <li>To let you perform CRM actions (create contacts, add leads, send templates, schedule meetings) from within Gmail.</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> sell your data, use it for advertising, or share it
+        with third parties for their own purposes.
+      </p>
+
+      <h2>3. Where the information goes</h2>
+      <p>
+        Information collected by the extension is transmitted over an encrypted (HTTPS)
+        connection to Webandcrafts' own internal backend servers, where it is stored
+        as part of the internal CRM and project systems. It is accessible only to
+        authorized Webandcrafts personnel.
+      </p>
+      <p>
+        Locally, the extension stores authentication tokens and limited cached state
+        in your browser's extension storage (<code>chrome.storage</code>). This stays
+        on your device and is cleared when you sign out.
+      </p>
+
+      <h2>4. Permissions the extension requests</h2>
+      <ul>
+        <li><strong>Access to <code>mail.google.com</code></strong> — to display WAC Pro controls inside Gmail and read the participants of the conversation you have open.</li>
+        <li><strong>Access to the WAC Pro backend host</strong> — to send and receive CRM, tracking, and project data.</li>
+        <li><strong>Storage</strong> — to keep you signed in and cache a small amount of state.</li>
+        <li><strong>Side panel</strong> — to show the CRM view alongside Gmail.</li>
+        <li><strong>Identity</strong> — to complete Google sign-in.</li>
+      </ul>
+
+      <h2>5. Data retention</h2>
+      <p>
+        CRM, contact, and email-engagement records are retained in the internal
+        backend in line with Webandcrafts' internal data-retention practices.
+        Locally stored tokens and cached data are removed when you sign out or remove
+        the extension.
+      </p>
+
+      <h2>6. Data security</h2>
+      <p>
+        All communication between the extension and our backend uses HTTPS.
+        Authentication tokens are stored locally and sensitive credentials such as
+        OAuth refresh tokens are stored encrypted on the backend. Access to the
+        internal systems is restricted to authorized employees.
+      </p>
+
+      <h2>7. Children's privacy</h2>
+      <p>
+        WAC Pro is an internal business tool and is not directed to, or intended for
+        use by, children.
+      </p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>
+        We may update this policy as the extension evolves. Material changes will be
+        reflected here with an updated "Last updated" date.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        Questions about this policy or your data can be directed to Webandcrafts at
+        <a href="mailto:info@webandcrafts.com">info@webandcrafts.com</a>.
+      </p>
+
+      <footer>
+        © 2026 Webandcrafts. WAC Pro is an internal tool for Webandcrafts employees.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

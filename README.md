@@ -1,0 +1,1 @@
+# wacpro-extension-privacypolicy
